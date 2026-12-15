@@ -18,7 +18,7 @@
 
 **Interaction :** *Avec sa présence et ses gestes, l’utilisateur perturbe l’environnement autour de lui, affectant les comportements et la lumière de nos kanjis*
 
-[Diagramme](https://github.com/Jadoooooou/DSN230_Prototypage/blob/9cda81174c7a6ee9e832cc5a1fe44938c2f95130/projet_final/01_Diagramme.md)
+[Diagramme](https://github.com/Jadoooooou/DSN230_Prototypage/blob/main/projet_final/01_Diagramme.md)
 
 **Choix techniques et matériels :** *Notre idée de départ était de faire un contact avec les kanjis pour une plus illustrer à quel point un écosystème peut être fragile* 
 
